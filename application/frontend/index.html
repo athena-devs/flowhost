@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FlowHost - Infraestrutura WhatsApp</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#29e09d",
+                        "primary-hover": "#20b57e",
+                        "background-light": "#f6f8f7",
+                        "background-dark": "#11211b",
+                        "surface-dark": "#1c2622",
+                        "border-dark": "#3d524a",
+                        "text-muted": "#9eb7ae",
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"],
+                        body: ["Inter", "sans-serif"],
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white min-h-screen flex flex-col font-display overflow-x-hidden selection:bg-primary selection:text-background-dark">
+<header class="sticky top-0 z-50 w-full border-b border-border-dark/50 bg-background-dark/80 backdrop-blur-md">
+<div class="flex items-center justify-between px-4 py-3 mx-auto max-w-7xl">
+<div class="flex items-center gap-2">
+<div class="flex items-center justify-center p-1.5 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-[24px]">dns</span>
+</div>
+<h1 class="text-lg font-bold tracking-tight text-white">FlowHost</h1>
+</div>
+<a class="hidden sm:flex items-center gap-2 text-sm font-semibold text-text-muted hover:text-primary transition-colors" href="#">
+<span>Falar com Engenheiro</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<button class="sm:hidden text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-grow">
+<section class="relative pt-12 pb-20 overflow-hidden px-4 @container">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[500px] bg-gradient-to-b from-primary/10 to-transparent opacity-40 blur-3xl pointer-events-none"></div>
+<div class="relative z-10 mx-auto max-w-4xl text-center flex flex-col items-center gap-8">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-border-dark/30 border border-border-dark text-primary text-xs font-semibold tracking-wide uppercase">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                    Infraestrutura Dedicada v2.0
+                </div>
+<div class="flex flex-col gap-4">
+<h2 class="text-4xl md:text-6xl font-black leading-[1.1] tracking-tight bg-gradient-to-br from-white via-white to-white/60 bg-clip-text text-transparent">
+                        Sua Própria API de WhatsApp e Chatbot. <br class="hidden md:block"/>
+<span class="text-primary">Sem custo por mensagem.</span>
+</h2>
+<p class="text-lg md:text-xl text-text-muted max-w-2xl mx-auto leading-relaxed">
+                        Tenha total controle dos seus dados e escale seu atendimento com Typebot e Evolution API sem surpresas na fatura no final do mês.
+                    </p>
+</div>
+<div class="flex flex-col w-full sm:flex-row items-center justify-center gap-4 mt-4">
+<button class="w-full sm:w-auto px-8 py-4 bg-primary hover:bg-primary-hover text-background-dark font-bold text-lg rounded-xl transition-all shadow-[0_0_20px_rgba(41,224,157,0.3)] hover:shadow-[0_0_30px_rgba(41,224,157,0.5)] flex items-center justify-center gap-2">
+<span>Quero Minha Infraestrutura</span>
+<span class="material-symbols-outlined">rocket_launch</span>
+</button>
+<button class="w-full sm:w-auto px-8 py-4 bg-surface-dark border border-border-dark hover:border-primary/50 text-white font-semibold text-lg rounded-xl transition-all flex items-center justify-center gap-2">
+<span>Ver Demo</span>
+<span class="material-symbols-outlined">play_circle</span>
+</button>
+</div>
+<div class="flex flex-wrap items-center justify-center gap-4 mt-8 text-sm font-medium text-text-muted/80">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+                        Setup em 24h
+                    </div>
+<div class="w-1 h-1 rounded-full bg-border-dark"></div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+                        Infraestrutura Dedicada
+                    </div>
+<div class="w-1 h-1 rounded-full bg-border-dark"></div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">check_circle</span>
+                        SSL Grátis
+                    </div>
+</div>
+</div>
+<div class="mt-16 mx-auto max-w-5xl rounded-xl border border-border-dark bg-surface-dark/50 p-2 backdrop-blur-sm shadow-2xl">
+<div class="rounded-lg overflow-hidden bg-background-dark aspect-[16/9] relative group">
+<div class="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-background-dark to-surface-dark" data-alt="Abstract dashboard interface showing chatbot flows and server metrics" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCQ9i97s-9UR7ezvXVKZgv6qGVkBqV-JWF2U2hBJ-0-5ZAyFtq7EFKn51EQxebdI_BFCCOYMSBfs67Fjl3AwWLv9d4H-OPqTl-yW5ZIzoXwU9WJT6B9TkrqLGHEDheMVVfINOihDHvJjrcf8QJixtTk61Ub2dbR7MGhUtoJ6stj_yfbZiV_AETgjiaVVw84zN6HHY-cNUVtcvbzT2S-93B-qrBl-BqO80mnBbvNmz4DvDlxr5O3w_9WBxeBUUXrVnk4ZBsFmAC1ixQ0'); background-size: cover; background-position: center;">
+<div class="absolute inset-0 bg-black/20"></div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 px-4 bg-surface-dark/30 border-y border-border-dark/30">
+<div class="max-w-6xl mx-auto">
+<div class="mb-12 text-center">
+<h3 class="text-3xl font-bold text-white mb-4">Problema vs Solução</h3>
+<p class="text-text-muted max-w-2xl mx-auto">Pare de pagar taxas abusivas por cada interação. Mude para um modelo previsível.</p>
+</div>
+<div class="grid md:grid-cols-2 gap-6">
+<div class="group relative overflow-hidden rounded-2xl border border-red-900/30 bg-background-dark p-8 transition-all hover:border-red-500/50">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-red-500 text-[120px]">trending_up</span>
+</div>
+<div class="relative z-10">
+<div class="mb-4 inline-flex items-center justify-center p-3 rounded-lg bg-red-500/10 text-red-500">
+<span class="material-symbols-outlined text-[32px]">money_off</span>
+</div>
+<h4 class="text-xl font-bold text-white mb-2">Custo Variável (Outros)</h4>
+<p class="text-text-muted mb-6">Cobrança por cada mensagem enviada, taxas de setup altas e suporte lento. Quanto mais você cresce, mais você paga.</p>
+<ul class="space-y-3 text-sm text-red-200/70">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">close</span>
+                                    Custo por mensagem
+                                </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">close</span>
+                                    Infraestrutura compartilhada lenta
+                                </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">close</span>
+                                    Dependência de terceiros
+                                </li>
+</ul>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-2xl border border-primary/30 bg-surface-dark p-8 transition-all hover:border-primary hover:shadow-[0_0_30px_rgba(41,224,157,0.1)]">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-primary text-[120px]">database</span>
+</div>
+<div class="relative z-10">
+<div class="mb-4 inline-flex items-center justify-center p-3 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-[32px]">verified</span>
+</div>
+<h4 class="text-xl font-bold text-white mb-2">Custo Fixo (FlowHost)</h4>
+<p class="text-text-muted mb-6">Valor mensal fixo, mensagens ilimitadas, infraestrutura dedicada e setup em 24h. Escale sem medo da fatura.</p>
+<ul class="space-y-3 text-sm text-primary/80">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">check</span>
+                                    Mensagens Ilimitadas
+                                </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">check</span>
+                                    Servidor VPS Dedicado
+                                </li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">check</span>
+                                    Controle total dos dados
+                                </li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 px-4">
+<div class="max-w-6xl mx-auto">
+<div class="mb-12">
+<h3 class="text-3xl font-bold text-white mb-4">Recursos Premium</h3>
+<p class="text-text-muted">Tudo o que você precisa para escalar sua operação de atendimento em um só lugar.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="p-6 rounded-2xl bg-surface-dark border border-border-dark hover:border-primary/50 transition-colors group">
+<div class="w-12 h-12 rounded-lg bg-background-dark border border-border-dark flex items-center justify-center mb-4 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[28px]">smart_toy</span>
+</div>
+<h4 class="text-lg font-bold text-white mb-2">Typebot Ilimitado</h4>
+<p class="text-text-muted text-sm leading-relaxed">
+                            Crie fluxos de conversa complexos, arraste e solte blocos e integre com qualquer sistema via API sem limites de execuções mensais.
+                        </p>
+</div>
+<div class="p-6 rounded-2xl bg-surface-dark border border-border-dark hover:border-primary/50 transition-colors group">
+<div class="w-12 h-12 rounded-lg bg-background-dark border border-border-dark flex items-center justify-center mb-4 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[28px]">api</span>
+</div>
+<h4 class="text-lg font-bold text-white mb-2">Evolution API Pronta</h4>
+<p class="text-text-muted text-sm leading-relaxed">
+                            A API de WhatsApp mais robusta do mercado (baseada em Baileys), pré-configurada e pronta para conectar seus números.
+                        </p>
+</div>
+<div class="p-6 rounded-2xl bg-surface-dark border border-border-dark hover:border-primary/50 transition-colors group">
+<div class="w-12 h-12 rounded-lg bg-background-dark border border-border-dark flex items-center justify-center mb-4 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[28px]">monitoring</span>
+</div>
+<h4 class="text-lg font-bold text-white mb-2">Uptime 99.9%</h4>
+<p class="text-text-muted text-sm leading-relaxed">
+                            Monitoramento 24/7 da sua instância. Garantia de estabilidade para seu negócio não parar de vender.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 px-4 bg-gradient-to-b from-background-dark to-surface-dark border-t border-border-dark/50">
+<div class="max-w-7xl mx-auto flex flex-col items-center">
+<div class="text-center mb-12">
+<h3 class="text-3xl md:text-4xl font-black text-white mb-4">Planos Simples e Transparentes</h3>
+<p class="text-text-muted max-w-xl mx-auto">Sem taxas ocultas, sem fidelidade. Cancele quando quiser.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full max-w-4xl">
+<div class="relative flex flex-col gap-6 rounded-2xl bg-surface-dark border border-border-dark p-8 shadow-xl hover:shadow-2xl transition-shadow h-full">
+<div class="flex items-start justify-between">
+<div>
+<h4 class="text-xl font-bold text-white">Plano Básico</h4>
+<p class="text-text-muted text-sm mt-1">Para quem está começando</p>
+</div>
+</div>
+<div class="flex items-baseline gap-1 my-2">
+<span class="text-sm font-medium text-text-muted">R$</span>
+<span class="text-5xl font-black text-white tracking-tight">35</span>
+<span class="text-lg text-text-muted font-medium">/mês</span>
+</div>
+<div class="space-y-4 py-4 border-t border-dashed border-border-dark flex-grow">
+<div class="flex items-start gap-3 text-sm text-gray-200">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check_circle</span>
+<span><strong class="text-white">Infraestrutura Compartilhada</strong></span>
+</div>
+<div class="flex items-start gap-3 text-sm text-gray-200">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check_circle</span>
+<span>Typebot + Evolution API</span>
+</div>
+<div class="flex items-start gap-3 text-sm text-gray-200">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check_circle</span>
+<span>SSL Incluso</span>
+</div>
+<div class="flex items-start gap-3 text-sm text-gray-200">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check_circle</span>
+<span>Suporte via Ticket</span>
+</div>
+<div class="mt-4 pt-4 border-t border-border-dark/30 text-xs text-text-muted space-y-2">
+<p class="font-semibold text-white/80 uppercase tracking-wide mb-2">Hardware Specs</p>
+<div class="grid grid-cols-2 gap-2">
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">memory</span> 4 vCPU Cores</div>
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">sim_card</span> 8 GB RAM</div>
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">hard_drive</span> 75GB NVMe/150SSD</div>
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">network_check</span> 200 Mbit/s Port</div>
+</div>
+</div>
+</div>
+<button class="w-full py-4 rounded-xl bg-surface-dark border border-border-dark hover:border-primary text-white font-bold text-lg transition-colors mt-auto">
+            Contratar Básico
+        </button>
+</div>
+<div class="relative w-full">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary to-blue-600 rounded-2xl blur opacity-20 transition duration-1000 group-hover:opacity-100 animate-pulse"></div>
+<div class="relative flex flex-col gap-6 rounded-2xl bg-surface-dark border border-primary/50 shadow-2xl h-full p-8">
+<div class="flex items-start justify-between">
+<div>
+<h4 class="text-xl font-bold text-white">Plano Profissional</h4>
+<p class="text-text-muted text-sm mt-1">Ideal para empresas em crescimento</p>
+</div>
+<span class="px-3 py-1 rounded-full bg-primary/20 text-primary text-xs font-bold uppercase tracking-wide border border-primary/20 whitespace-nowrap">
+                    Mais Popular
+                </span>
+</div>
+<div class="flex items-baseline gap-1 my-2">
+<span class="text-sm font-medium text-text-muted">R$</span>
+<span class="text-5xl font-black text-white tracking-tight">150</span>
+<span class="text-lg text-text-muted font-medium">/mês</span>
+</div>
+<div class="space-y-4 py-4 border-t border-dashed border-border-dark flex-grow">
+<div class="flex items-start gap-3 text-sm text-gray-200">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check_circle</span>
+<span><strong class="text-white">Infraestrutura Dedicada</strong></span>
+</div>
+<div class="flex items-start gap-3 text-sm text-gray-200">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check_circle</span>
+<span>Typebot + Evolution API</span>
+</div>
+<div class="flex items-start gap-3 text-sm text-gray-200">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check_circle</span>
+<span>SSL Incluso</span>
+</div>
+<div class="flex items-start gap-3 text-sm text-gray-200">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check_circle</span>
+<span>Suporte Prioritário</span>
+</div>
+<div class="mt-4 pt-4 border-t border-border-dark/30 text-xs text-text-muted space-y-2">
+<p class="font-semibold text-white/80 uppercase tracking-wide mb-2">Hardware Specs</p>
+<div class="grid grid-cols-2 gap-2">
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">memory</span> 4 vCPU Cores</div>
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">sim_card</span> 8 GB RAM</div>
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">hard_drive</span> 75GB NVMe/150SSD</div>
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">network_check</span> 200 Mbit/s Port</div>
+<div class="flex items-center gap-1.5 col-span-2"><span class="material-symbols-outlined text-[16px]">backup</span>Backups Diários</div>
+</div>
+</div>
+</div>
+<button class="w-full py-4 rounded-xl bg-primary hover:bg-primary-hover text-background-dark font-bold text-lg transition-colors shadow-lg shadow-primary/20 mt-auto">
+                Contratar Profissional
+            </button>
+</div>
+</div>
+</div>
+<p class="text-center text-xs text-text-muted mt-8">Garantia de 7 dias ou seu dinheiro de volta em todos os planos</p>
+</div>
+</section>
+</main>
+<footer class="bg-background-dark border-t border-border-dark/50 py-8 px-4">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary/50 text-[20px]">dns</span>
+<span class="text-white font-semibold tracking-tight">FlowHost</span>
+</div>
+<p class="text-text-muted text-sm">
+                © 2026 FlowHost. Todos os direitos reservados.
+            </p>
+<div class="text-text-muted text-xs flex items-center gap-1 opacity-60 hover:opacity-100 transition-opacity">
+<span>Produced by</span>
+<span class="font-bold text-white">fable00</span>
+</div>
+</div>
+</footer>
+</body></html>

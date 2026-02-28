@@ -1,0 +1,112 @@
+volumes:
+  database-data:
+    driver: local
+    name: pg-flowhost
+  openobserve-data:
+    driver: local
+    name: openobserve-flowhost  
+networks:
+  flowhost-app:
+    name: flowhost
+  global-net:
+    external: true
+
+services:
+  openobserve:
+    image: public.ecr.aws/zinclabs/openobserve:latest
+    container_name: openobserve
+    restart: unless-stopped
+    networks:
+      - flowhost-app
+      - global-net
+    volumes:
+      - openobserve-data:/data
+    environment:
+      - ZO_DATA_DIR=/data
+      - ZO_ROOT_USER_EMAIL=${OBS_EMAIL}
+      - ZO_ROOT_USER_PASSWORD=${OBS_PASSWORD}
+  db:
+    image: postgres:16.6
+    restart: always
+    container_name: flowhost-postgres
+    environment:
+      POSTGRES_USER: admin 
+      POSTGRES_DB: flowhost
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    networks:
+      - flowhost-app
+    volumes:
+      - database-data:/var/lib/postgresql/data
+    labels:
+      - docker-volume-backup.stop-during-backup=true
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U admin -d voice_memo"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+  redis:
+    image: redis:alpine
+    container_name: flowhost-redis
+    networks:
+      - flowhost-app
+  migrator:
+    image: ${IMAGE_NAME}:migrator
+    container_name: flowhost-migrator
+    command: npx prisma db push
+    environment:
+      DATABASE_URL: ${DATABASE_URL} 
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - flowhost-app
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ${IMAGE_NAME}:${VERSION}
+    container_name: flowhost
+    environment:
+      NODE_ENV: production
+      PORT: 3333
+      
+      DATABASE_URL: ${DATABASE_URL}
+      API_KEY: ${API_KEY}
+      JWT_SECRET: ${JWT_SECRET}
+      
+      # Jwt
+      JWT_EXPIRES_IN: 604800
+      SALT_RESULT: 10
+            
+      # Google
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID}
+      GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET}
+      GOOGLE_REDIRECT_URI: ${GOOGLE_REDIRECT_URI}
+      CORS_ORIGIN: ${CORS_ORIGIN}
+
+      # Openobserve
+      OTLP_AUTH_HEADER: ${OTLP_AUTH_HEADER}
+      OTLP_URL: "http://openobserve:5080/api/default/v1/traces"
+      OTLP_SERVICE_NAME: "flowhost-backend"
+      
+      # Mail
+      MAIL_HOST : ${MAIL_HOST}
+      MAIL_USER : ${MAIL_USER}
+      MAIL_PASS : ${MAIL_PASS}
+      MAIL_PORT : ${MAIL_PORT:-587}
+      MAIL_SECURE : ${MAIL_SECURE:-false}
+      MAIL_FROM : ${MAIL_FROM}
+
+      #Stripe
+      STRIPE_SECRET_KEY: ${STRIPE_SECRET_KEY},
+      STRIPE_WEBHOOK_SECRET: ${STRIPE_WEBHOOK_SECRET}
+
+    depends_on:
+      migrator:
+        condition: service_completed_successfully
+      db:
+        condition: service_healthy
+    networks:
+      - flowhost-app
+      - global-net
+    restart: always

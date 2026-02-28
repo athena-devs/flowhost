@@ -1,0 +1,5 @@
+.tool-versions
+database.db
+database.db-journal
+uploads
+dist
